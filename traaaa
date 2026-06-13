@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SDTU</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#6d0019,#8b0022,#d95c00);
+padding:20px;
+}
+
+.card{
+width:100%;
+max-width:400px;
+background:rgba(255,255,255,.1);
+backdrop-filter:blur(15px);
+border-radius:30px;
+padding:35px 25px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
+.logo{
+width:140px;
+height:140px;
+margin:auto;
+border-radius:50%;
+background:#7a001f;
+display:flex;
+justify-content:center;
+align-items:center;
+border:4px solid rgba(255,255,255,.15);
+box-shadow:0 0 30px rgba(255,255,255,.25);
+animation:glow 3s infinite;
+}
+
+.logo i{
+font-size:70px;
+color:#ff7a1a;
+}
+
+@keyframes glow{
+50%{
+box-shadow:0 0 50px rgba(255,255,255,.45);
+}
+}
+
+h1{
+color:#fff;
+font-size:42px;
+margin-top:18px;
+}
+
+.subtitle{
+color:#eee;
+margin-top:8px;
+margin-bottom:25px;
+font-size:15px;
+}
+
+.link{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+text-decoration:none;
+color:white;
+padding:18px;
+margin:14px 0;
+border-radius:18px;
+font-size:18px;
+font-weight:700;
+transition:.3s;
+}
+
+.link:hover{
+transform:translateY(-3px);
+}
+
+.telegram{
+background:#229ED9;
+}
+
+.instagram{
+background:linear-gradient(
+45deg,
+#f09433,
+#e6683c,
+#dc2743,
+#cc2366,
+#bc1888
+);
+}
+
+.link i{
+font-size:24px;
+}
+
+.footer{
+margin-top:20px;
+color:rgba(255,255,255,.8);
+font-size:14px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+<div class="logo">
+<i class="fa-solid fa-compass-drafting"></i>
+</div>
+
+<h1>SDTU</h1>
+
+<div class="subtitle">
+Samarqand Davlat Texnika Universiteti
+</div>
+
+<a href="https://t.me/sstueduuz" target="_blank" class="link telegram">
+<i class="fa-brands fa-telegram"></i>
+Telegram
+</a>
+
+<a href="https://www.instagram.com/sdtu.uz?igsh=aDR6bHczeGR2MjJk&utm_source=qr" target="_blank" class="link instagram">
+<i class="fa-brands fa-instagram"></i>
+Instagram
+</a>
+
+<div class="footer">
+© SDTU
+</div>
+
+</div>
+
+</body>
+</html>
